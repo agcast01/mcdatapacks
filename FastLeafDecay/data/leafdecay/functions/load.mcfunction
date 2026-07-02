@@ -1,0 +1,1 @@
+tellraw @a {text: "Fast Leaf Decay is loaded", color: "#00FF00"}
